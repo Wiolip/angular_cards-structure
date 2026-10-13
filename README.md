@@ -4,15 +4,16 @@ Zadanie z modułu Angular. Repozytorium zawiera kod startowy aplikacji Moonbase 
 
 ## Zadanie
 
-- Create four status cards inside dashboard.component.html with mocked data for:
-  - Total missions
-  - Active missions
-  - Open incidents
-  - Critical incidents
+W pliku `src/app/features/dashboard/dashboard.html` utwórz cztery karty statusowe z zamockowanymi danymi:
 
-Each card should display at least a title and a number.
+- Total Missions,
+- Active Missions,
+- Open Incidents,
+- Critical Incidents.
 
-💡 Notice that all cards share exactly the same structure and only their data changes. This is a good moment to recognize a recurring UI pattern that should become a reusable component.
+Każda karta powinna wyświetlać co najmniej tytuł i liczbę.
+
+💡 Zauważ, że wszystkie karty mają dokładnie taką samą strukturę, a zmieniają się tylko dane. To dobry moment, aby rozpoznać powtarzalny wzorzec UI, który powinien stać się osobnym komponentem.
 
 ## Jak zacząć
 
